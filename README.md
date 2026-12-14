@@ -4,7 +4,7 @@
   <a href="https://murtaza-qureshi.vercel.app/"><img src="assets/btn-portfolio.webp" alt="Portfolio" height="38"></a>
   <a href="https://murtaza-qureshi.vercel.app/resume"><img src="assets/btn-resume.webp" alt="Résumé" height="38"></a>
   <a href="https://www.linkedin.com/in/murtaza-qureshi/"><img src="assets/btn-linkedin.webp" alt="LinkedIn" height="38"></a>
-  <a href="mailto:mrforgetful.04@gmail.com"><img src="assets/btn-email.webp" alt="Email" height="38"></a>
+  <a href="mailto:noormurtazaq@gmail.com"><img src="assets/btn-email.webp" alt="Email" height="38"></a>
 </p>
 
 <br>
@@ -34,4 +34,4 @@
 
 <br><br>
 
-<a href="mailto:mrforgetful.04@gmail.com"><img src="assets/contact.webp" alt="03, Start a project. Available for work. Remote, full-time or contract. Designer who codes. Developer who designs. mrforgetful.04@gmail.com" width="100%"></a>
+<a href="mailto:noormurtazaq@gmail.com"><img src="assets/contact.webp" alt="03, Start a project. Available for work. Remote, full-time or contract. Designer who codes. Developer who designs. noormurtazaq@gmail.com" width="100%"></a>
